@@ -1,3 +1,3 @@
 # projeto-python
-projetinho de cadastro de fichas escolares
-ainda esta em andamento e pode passar por varias mudanças
+projetinho de cadastro de fichas escolares /n
+ainda não esta concluido e pode passar por diversas mudanças.
